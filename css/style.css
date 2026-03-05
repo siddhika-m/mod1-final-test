@@ -86,27 +86,6 @@ ul {
   color: var(--Dark-green);
 }
 
-.primary::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  right: 100%;
-  width: 100vw;
-  height: 100%;
-  background: var(--lightest-green);
-
-}
-
-.primary::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 100%;
-  width: 100vw;
-  height: 100%;
-  background: var(--lightest-green);
-  object-fit: contain;
-}
 
 /*NavBar*/
 
@@ -185,31 +164,33 @@ nav a {
 .heading {
   background-color: var(--lightest-green);
   border-radius: 20px;
-  padding: 4px;
+  padding: 4px 16px;
   font-size: 4.8rem;
   font-family: 'NoticiaText', sans-serif;
   font-weight: 700;
   color: var(--Bg-green);
 }
-.top{
+
+.top {
   border-bottom-right-radius: 0;
 }
 
 .middle {
   position: absolute;
-  right: 432px;
+  right: 416px;
   border-top-right-radius: 0;
   border-top-left-radius: 0;
   border-bottom-right-radius: 0;
 }
-.bottom{
+
+.bottom {
   padding-top: 30px;
-border-top-left-radius: 0;
+  border-top-left-radius: 0;
 }
 .graph-card {
   background-color: var(--Dark-green);
   border-radius: 12px;
-  padding: 20px ;  
+  padding: 20px;
   z-index: 3;
   font-family: 'WorkSans', sans-serif;
   font-weight: 400;
@@ -232,7 +213,7 @@ border-top-left-radius: 0;
   top: -100px;
 }
 
-.image-group img{
+.image-group img {
   height: 350px;
 }
 
@@ -243,11 +224,12 @@ border-top-left-radius: 0;
   font-weight: 400;
 }
 
-.hero-content p{
-    margin-top: 32px;
-
+.hero-content p {
+  margin-top: 32px;
+  padding-right: 40px;
 }
-.btns{
+
+.btns {
   margin: 30px auto;
 }
 .hero-btn {
@@ -256,7 +238,6 @@ border-top-left-radius: 0;
   font-family: 'WorkSans', sans-serif;
   font-weight: 400;
   outline: none;
-  flex: 2;
   padding: 8px 16px;
   margin-right: 8px;
   background-color: var(--Bg-green);

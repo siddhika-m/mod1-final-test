@@ -5,68 +5,116 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Final Test</title>
-  <link rel="stylesheet" href="./css/style.css"> <!--Stylesheet-->
+  <link rel="stylesheet" href="./css/style.css"> <!--Stylesheet 1-->
+  <link rel="stylesheet" href="./css/style2.css"> <!--Stylesheet 2-->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
     integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    crossorigin="anonymous" referrerpolicy="no-referrer" /> <!--Font awesome-->
   <script src="./script/script.js" defer></script> <!--Script-->
 </head>
 
 <body>
-  <header class="container">
+  <!--Header Section-->
+  <header>
     <div class="primary">
       <p>ThoughtSpot acquires Mobe to define the next generation of collaborative BI</p>
       <span>&gt;&gt; <a href="#"> Learn More</a></span>
     </div>
-    <nav class="secondry">
+    <nav class="container secondry">
       <div class="nav-logo">
         <img src="./assets/images/Mobe.svg" alt="logo of the page">
       </div>
       <ul class="nav-tabs">
-        <li><a href="#">Modern BI</a></li>
+        <li><a href="#about">Modern BI</a></li>
         <li><a href="#">Why Mobe</a></li>
         <li><a href="#">Customer Services</a></li>
         <li><a href="#">Compare Plans</a></li>
         <li><a href="#">Resources</a></li>
       </ul>
-      <div class="btns">
+      <div>
         <button class="btn">Sign in</button>
         <button class="btn">Try for free</button>
       </div>
     </nav>
   </header>
 
-  <main class="container">
-    <section class="hero-container">
+  <!--Main Section-->
+  <main>
+    <!--Hero Section-->
+    <section class="container hero-container">
       <div class="top-main">
-      <div class="heading-block">
-        <h2 class="heading top">Business Intelligences </h2>
-        <h2 class="heading middle">built around</h2>
-      </div>
+        <div class="heading-block">
+          <h2 class="heading top">Business Intelligences </h2>
+          <h2 class="heading middle">built around</h2>
+        </div>
 
-      <div class="graph-card">
-        <h2>8.2 K</h2>
-        <span><i class="fa-solid fa-caret-up"></i> 12.16%</span>
-        <img src="./assets/images/graph.svg" alt="graph dipicting performance">
-      </div>
-      </div>
-      <div class="top-main">
-      <div class="image-group">
-        <img src="./assets/images/Group 2.png" alt="Team working">
-      </div>
-
-      <div class="hero-content">
-        <div class="heading bottom">data teams</div>
-        <p>Mobe is the central hub for your organization's analysis, uniting data teams and buisness teams around data
-          to drive business outcomes.</p>
-        <div class="btns">
-          <button class="hero-btn">Try for free</button>
-          <button class="hero-btn">Request demo</button>
+        <div class="graph-card">
+          <h2>8.2 K</h2>
+          <span><i class="fa-solid fa-caret-up"></i> 12.16%</span>
+          <img src="./assets/images/graph.svg" alt="graph dipicting performance">
         </div>
       </div>
+      <div class="top-main">
+        <div class="image-group">
+          <img src="./assets/images/Group 2.png" alt="Team working">
+        </div>
+
+        <div class="hero-content">
+          <div class="heading bottom">data teams</div>
+          <p>Mobe is the central hub for your organization's analysis, uniting data teams and buisness teams around data
+            to drive business outcomes.</p>
+          <div class="btns">
+            <button class="hero-btn">Try for free</button>
+            <button class="hero-btn">Request demo</button>
+          </div>
+        </div>
       </div>
     </section>
 
+    <!--Part 2-->
+    <section class="page2">
+      <div class="container ">
+        <div class="mobe-detail">
+          <div class="about-image"> <img src="./assets/images/image 2.png" alt=""></div>
+          <div class="about-content">
+            <h3 class="subheading">LIVE WEEKLY GROUP DEMO</h3>
+            <h2>Get to know Mobe</h2>
+            <p>Get a firsthand look at how Mobe helps data teams deliver high-impact ad hoc analysis and self-service
+              reporting in one platform.</p>
+            <button class="save">Save your seat</button>
+          </div>
+        </div>
+        <div class="mobe-detail">
+          <div class="about-content beyond">
+            <h3 class="subheading">MODERN BUSINESS INTELLIGENCE</h3>
+            <h2>Beyond BI as you know it</h2>
+            <p>Behind every great idea is really great data. Mobe is the single platform to unite data teams and
+              business teams around analytical work.</p>
+            <button class="save">Platform overview</button>
+          </div>
+          <div class="grid-items">
+            <div class="ad"><img src="./assets/images/icon1.svg" alt="ad analysis">
+              <p>Ad hoc analysis</p>
+            </div>
+            <div class="square"></div>
+            <div class="download"><img src="./assets/images/icon2.svg" alt="download button">
+              <p>Self serve reporting </p>
+            </div>
+            <div class="rectangle"></div>
+            <div class="little-box"></div>
+            <div class="dashboard"><img src="./assets/images/icon3.svg" alt="dashboard">
+              <p>Interatic dashboard</p>
+            </div>
+            <div class="choice"><img src="./assets/images/icon4.svg" alt="choices">
+              <p>Custom data apps</p>
+            </div>
+            <div class="eye"><img src="./assets/images/icon5.svg" alt="eye symbol">
+              <p>Advanced analytics</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 </body>
 
